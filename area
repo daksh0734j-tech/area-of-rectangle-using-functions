@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+void area(int l, int b)
+{
+    printf("Area = %d\n", l * b);
+}
+
+int main(void)
+{
+    int l, b;
+    printf("Enter length and breadth: ");
+    scanf("%d %d", &l, &b);
+    area(l, b);
+    return 0;
+}
